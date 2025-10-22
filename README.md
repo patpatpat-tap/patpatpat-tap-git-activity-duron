@@ -1,6 +1,6 @@
 # Git Activity
 
-**Name:** Duron
+**Name:** Duron, Roman Patrick A.
 **Course/Year:** BSIT 3rd Year 
 
 ### What I learned
